@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "cover": "/images/blog1.jpg",
+    "title": "Understanding JavaScript Closures",
+    "author": "John Doe",
+    "author_img": "/images/authors/john.jpg",
+    "posted_date": "2026-01-12",
+    "reading_time": "5 min",
+    "hashtags": ["javascript", "programming", "webdev"]
+  },
+  {
+    "id": 2,
+    "cover": "/images/blog2.jpg",
+    "title": "A Beginner's Guide to React Hooks",
+    "author": "Sarah Khan",
+    "author_img": "/images/authors/sarah.jpg",
+    "posted_date": "2026-02-05",
+    "reading_time": "7 min",
+    "hashtags": ["react", "frontend", "javascript"]
+  },
+  {
+    "id": 3,
+    "cover": "/images/blog3.jpg",
+    "title": "How CSS Grid Simplifies Layout Design",
+    "author": "Michael Lee",
+    "author_img": "/images/authors/michael.jpg",
+    "posted_date": "2026-02-18",
+    "reading_time": "6 min",
+    "hashtags": ["css", "webdesign", "frontend"]
+  },
+  {
+    "id": 4,
+    "cover": "/images/blog4.jpg",
+    "title": "10 Tips for Writing Clean Code",
+    "author": "Emily Watson",
+    "author_img": "/images/authors/emily.jpg",
+    "posted_date": "2026-03-01",
+    "reading_time": "8 min",
+    "hashtags": ["coding", "bestpractices", "software"]
+  },
+  {
+    "id": 5,
+    "cover": "/images/blog5.jpg",
+    "title": "Getting Started with Node.js",
+    "author": "David Rahman",
+    "author_img": "/images/authors/david.jpg",
+    "posted_date": "2026-03-06",
+    "reading_time": "9 min",
+    "hashtags": ["nodejs", "backend", "javascript"]
+  }
+]
