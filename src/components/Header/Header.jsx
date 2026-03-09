@@ -1,4 +1,5 @@
 import profile from '../../assets/images/profile.png'
+
 const Header = () => {
     return (
         <header className='flex justify-between items-center p-4 mx-4 border-b-2'>
